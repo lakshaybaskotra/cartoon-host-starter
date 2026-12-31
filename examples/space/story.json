@@ -1,0 +1,10 @@
+{
+  "background": "#2B3A67",
+  "voice": 3,
+  "lines": [
+    {"text": "Venus has a very strange day.", "mood": "happy", "hands": "wave", "move": "walk_in", "camera": "wide"},
+    {"text": "One turn takes two hundred and forty three Earth days.", "caption": "One turn takes 243 Earth days.", "mood": "calm", "hands": "point_up", "look": "up", "camera": "medium"},
+    {"text": "But one year takes only two hundred and twenty five.", "caption": "But one year takes only 225.", "mood": ["confused", "surprised"], "hands": "think", "camera": "close", "background": "#6B2B4F"},
+    {"text": "So one turn is longer than a year.", "mood": "smug", "hands": "shrug", "camera": "medium", "background": "#1F6B62"}
+  ]
+}

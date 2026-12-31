@@ -1,0 +1,5 @@
+bpy==5.3.1
+numpy==2.5.5
+pillow
+soundfile
+sherpa-onnx==2.0.4
